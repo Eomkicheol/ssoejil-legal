@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 · 모두의 쇠질</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+    color: #161616; background: #F4F4EF;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  a { color: inherit; text-underline-offset: .2em; }
+  h1 { font-size: 1.75rem; line-height: 1.3; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2.75rem 0 .75rem; scroll-margin-top: 1rem; }
+  h3 { font-size: 1.02rem; margin: 1.75rem 0 .5rem; }
+  .meta { margin: 0 0 1.5rem; font-size: .92rem; opacity: .8; }
+  .top { font-size: .92rem; margin-bottom: 1.5rem; }
+  .top a { margin-right: .9rem; }
+  .lead {
+    border: 2px solid currentColor; border-radius: 12px;
+    padding: .9rem 1.25rem; margin: 1.5rem 0;
+  }
+  .lead strong { display: block; margin-bottom: .25rem; }
+  ul, ol { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  .toc { columns: 2; column-gap: 2rem; font-size: .95rem; }
+  .toc li { break-inside: avoid; margin: .2rem 0; }
+  table { width: 100%; border-collapse: collapse; margin: .75rem 0 1rem; font-size: .93rem; }
+  th, td { border: 1px solid #C9C9C0; padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  th { background: #E8E8E0; }
+  th[scope="row"] { width: 30%; }
+  .note { font-size: .92rem; opacity: .85; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #C9C9C0; font-size: .92rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #F4F4EF; background: #161616; }
+    th, td { border-color: #3A3A36; }
+    th { background: #23231F; }
+    footer { border-color: #3A3A36; }
+  }
+  @media (max-width: 32rem) { .toc { columns: 1; } }
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <a href="./index.html">모두의 쇠질</a>
+  <a href="./terms.html">이용약관</a>
+  <a href="./consent.html">가입 동의 안내</a>
+  <a href="./support.html">지원</a>
+</nav>
+
+<h1>개인정보 처리방침</h1>
+<p class="meta">
+  모두의 쇠질 · 시행일 2026년 12월 16일
+</p>
+
+<p>
+  「모두의 쇠질」(아래 「쇠질」) 앱의 개발자(아래 「운영자」)는
+  「개인정보 보호법」 제30조에 따라 이용자의 개인정보를 어떻게 처리하는지 알리려고 이 처리방침을 둡니다.
+  이 방침은 iPhone·Android 앱과 Apple Watch·Wear OS 워치 앱에 함께 적용됩니다.
+</p>
+
+<div class="lead">
+  <strong>한눈에 보기</strong>
+  <ul>
+    <li>카카오·Apple·Google 계정으로 가입합니다. 이름·이메일·전화번호를 따로 받지 않습니다. 다만 Android 에서 Google 로 가입하면 Google 이 보내는 이메일·이름·프로필 사진 주소가 함께 저장됩니다.</li>
+    <li>몸 정보·체중·식단은 건강 민감정보로 따로 동의를 받고, 본인만 봅니다. 설정에서 동의를 철회하면 바로 지웁니다.</li>
+    <li>찐인증 위치는 사진을 찍는 순간 한 번만 잽니다. 서버는 「헬스장 안/밖」만 남기고 좌표는 버립니다. 이동 경로는 저장하지 않습니다.</li>
+    <li>광고 도구를 넣지 않았고, 광고 ID 를 쓰지 않으며, 다른 앱·웹사이트에서 이용자를 추적하지 않습니다.</li>
+    <li>앱 오류를 고치고 사용 흐름을 보려고 Google 의 오류 보고·사용 통계 도구(Firebase)를 씁니다. 계정·닉네임·운동 내용은 보내지 않고, 설정에서 끌 수 있습니다(<a href="#auto-collect">12</a>).</li>
+    <li>개인정보를 팔거나 제3자에게 제공하지 않습니다. 서버·파일 보관·푸시·오류 보고·사용 통계·백업은 외부 업체에 맡기며, 그중 일부는 국외로 이전됩니다(<a href="#outsourcing">9</a>·<a href="#transfer">10</a>).</li>
+    <li>앱 안에서 내 데이터 내려받기와 계정 삭제를 할 수 있습니다. 만 19세 이상만 가입할 수 있습니다.</li>
+  </ul>
+</div>
+
+<ol class="toc">
+  <li><a href="#purpose">처리 목적</a></li>
+  <li><a href="#items">처리하는 항목</a></li>
+  <li><a href="#visible">다른 이용자에게 보이는 정보</a></li>
+  <li><a href="#retention">보유·이용 기간</a></li>
+  <li><a href="#destruction">파기 절차와 방법</a></li>
+  <li><a href="#sensitive">민감정보(건강) 처리</a></li>
+  <li><a href="#location">위치 정보 처리</a></li>
+  <li><a href="#third-party">제3자 제공</a></li>
+  <li><a href="#outsourcing">처리 위탁</a></li>
+  <li><a href="#transfer">국외 이전</a></li>
+  <li><a href="#device">기기에 저장되는 정보</a></li>
+  <li><a href="#auto-collect">자동 수집 장치</a></li>
+  <li><a href="#automated">자동으로 내려지는 결정</a></li>
+  <li><a href="#rights">이용자의 권리와 행사 방법</a></li>
+  <li><a href="#minors">만 19세 미만</a></li>
+  <li><a href="#security">안전성 확보 조치</a></li>
+  <li><a href="#officer">개인정보 보호책임자</a></li>
+  <li><a href="#remedy">권익침해 구제 방법</a></li>
+  <li><a href="#changes">처리방침 변경</a></li>
+</ol>
+
+<h2 id="purpose">1. 개인정보를 처리하는 목적</h2>
+<ul>
+  <li><strong>가입·로그인과 계정 관리</strong> — 본인 식별, 로그인 유지, 계정 삭제 처리</li>
+  <li><strong>운동 기록과 맞춤 플랜</strong> — 세트 기록, 레벨·출근 도장, 몸 정보로 플랜·칼로리를 계산하고 체중 추세에 따라 자동 조정, 체중·식단 기록</li>
+  <li><strong>찐인증과 신기록(PR) 심판</strong> — 헬스장에서 운동했는지 사진·위치·기기 확인으로 판정, 신기록 영상을 심판에게 보여 판정</li>
+  <li><strong>함께하는 기능</strong> — 크루 피드 글·댓글, 리그 순위, 크루 레이드 출석, 동기 크루 매칭, 업적</li>
+  <li><strong>알림</strong> — 앱 안 알림과 푸시 알림 전달</li>
+  <li><strong>안전한 이용</strong> — 기록 조작(시각 조작·사진 재사용 등) 방지, 신고 처리·차단·이용 제한, 요청 남용 방지, 장애 조사</li>
+  <li><strong>문의 응대와 권리 행사 처리</strong></li>
+  <li><strong>서비스 개선</strong> — 이미 저장된 기록을 사람별이 아니라 주 단위 수(집계)로만 봅니다. 계정을 삭제할 때 고른 「떠나는 이유」도 달별 수로만 남깁니다.</li>
+  <li><strong>오류 수정과 사용 통계</strong> — 앱이 멈추거나 오류가 난 원인을 찾아 고치고, 가입·온보딩·운동 끝·찐인증·크루 가입 가운데 어디에서 앱을 떠나는지 수로 봅니다(<a href="#auto-collect">12절</a>).</li>
+  <li><strong>광고성 정보 전송</strong> — 선택 동의한 사람에게만. 지금은 보내지 않으며, 보내게 되면 내용과 방법을 먼저 알립니다.</li>
+</ul>
+
+<h2 id="items">2. 처리하는 개인정보 항목</h2>
+
+<h3>2-1. 가입할 때 (필수)</h3>
+<ul>
+  <li><strong>소셜 로그인 식별자</strong> — iPhone 은 카카오·Apple, Android 는 카카오·Google 로 로그인합니다.
+    <ul>
+      <li>카카오: 카카오 회원번호. 카카오에서는 로그인 식별(openid)만 받고 이메일·이름·프로필은 받지 않습니다.</li>
+      <li>Apple: Apple 사용자 식별자. 이름·이메일은 요청하지 않습니다.</li>
+      <li>Google(Android): Google 계정 식별자와 <strong>Google 계정 이메일·이름·프로필 사진 주소</strong>. Google 이 로그인 정보에 늘 담아 보내 서버 인증 시스템에 자동으로 저장됩니다. 앱 화면에는 쓰지 않습니다.</li>
+    </ul>
+  </li>
+  <li><strong>닉네임</strong>, 가입 시각</li>
+  <li><strong>동의 기록</strong> — 이용약관·개인정보 수집·이용·민감정보(건강) 처리·만 19세 이상 확인·광고성 정보 수신의 동의 여부·버전·시각</li>
+</ul>
+
+<h3>2-2. 민감정보(건강) — 별도 동의</h3>
+<p>성별·나이·키·체중·목표 체중·운동 경력·주 운동 횟수·운동 장소·운동 시간·주로 쓰는 기구, 체중 기록, 식단 기록(끼니·음식 이름·양·열량·탄수화물·단백질·지방·메모), 2주 조정 이력(주 평균 체중·변화량·조정 전후 칼로리), 이를 바탕으로 만든 플랜·루틴. 자세한 내용은 <a href="#sensitive">6절</a>.</p>
+
+<h3>2-3. 앱을 쓰면서 생기는 정보 (필수)</h3>
+<ul>
+  <li><strong>운동 기록</strong> — 종목·무게·횟수·세트·워밍업 여부, 기록 시각과 기기 기준 경과 시간, 앱이 만든 무작위 부팅 번호(시각 조작 판단용)</li>
+  <li><strong>운동 결과</strong> — 세션 요약·작업량·종목별 최고 기록·XP·레벨·출근 도장·주 목표 이력·업적</li>
+  <li><strong>게임 기록</strong> — 리그 그룹·점수·순위, 레이드 출석·콕 찌르기, 동기 크루 신청(시작 주·시간대 — 위치 없음)</li>
+  <li><strong>알림</strong> — 앱 안 알림(종류·보낸 사람·읽은 시각), 알림 설정(종류별 켬/끔·방해 금지 시간)</li>
+</ul>
+
+<h3>2-4. 그 기능을 쓸 때만</h3>
+<ul>
+  <li><strong>찐인증</strong> — 앱 안에서 찍은 사진과 썸네일(위치 등 메타데이터를 지우고 워터마크를 넣음), 사진 지문(SHA-256 — 재사용 확인), 찍는 순간의 위치(좌표·정확도·측정 시각 — 판정 뒤 버림, <a href="#location">7절</a>), 판정 결과(헬스장 안/밖·맞은 내 헬스장·100m 단위 거리 구간·위치 조작 표시), 기기 무결성 확인 결과(Android Play Integrity · iPhone App Attest 키)</li>
+  <li><strong>내 헬스장</strong> — 등록한 헬스장, 헬스장을 새로 추가한 시각(남용 방지)</li>
+  <li><strong>「내 주변」 헬스장 찾기</strong> — 약 100m 단위로 줄인 지금 위치. 거리 계산에만 쓰고 저장하지 않습니다.</li>
+  <li><strong>검색어</strong> — 식품·헬스장 검색어. 검색에만 쓰고 저장하지 않습니다.</li>
+  <li><strong>신기록(PR) 심판</strong> — PR 영상(최대 30초·720p·소리 없음·위치 등 메타데이터 없음), 신청 기록(종목·무게·횟수·이전 최고 기록·동의 버전), 심판으로서 한 판정(굿/노·체크 3문항·한마디 100자까지)</li>
+  <li><strong>크루</strong> — 크루 이름·규칙·초대 메시지, 소속·역할·가입 경로, 글·운동 한마디·댓글·반응·손 들기</li>
+  <li><strong>신고·차단</strong> — 신고 사유·상세(200자까지)와 신고한 순간의 대상 사본(글·닉네임 등), 차단 목록</li>
+  <li><strong>떠나는 이유</strong> — 계정을 삭제할 때 고르면(선택) 사람과 이을 수 없는 달별 수로만 남깁니다.</li>
+  <li><strong>문의</strong> — 메일로 문의하면 보낸 메일 주소와 내용. 마이 › 설정 › 문의하기는 메일 앱을 열어 제목과 앱 버전·OS 버전만 미리 채웁니다(계정 정보는 넣지 않음). 문의를 처리하는 데만 쓰고, 지워 달라고 요청하면 지웁니다.</li>
+</ul>
+
+<h3>2-5. 자동으로 생기는 정보</h3>
+<ul>
+  <li><strong>서버 접속 기록</strong> — IP 주소·User-Agent·요청 시각·요청 주소. 서버 운영사(Supabase)가 남기며, 앱이 따로 싣지 않습니다. 닉네임·체중·식단·검색어 같은 입력은 요청 주소에 싣지 않습니다.</li>
+  <li><strong>푸시 알림 정보</strong> — 푸시 토큰(앱 설치마다 Firebase 가 만드는 무작위 값인 Firebase 설치 ID), Firebase 가 보내는 기기·앱 정보(OS 버전·기기 모델·앱 버전 등). 가입을 마치고 알림을 허용한 기기만 푸시에 등록하고 이 값을 서버에 둡니다. 알림을 허용하지 않았거나 로그아웃하면 서버에서 지웁니다.</li>
+  <li><strong>오류 보고</strong>(Firebase Crashlytics) — 앱이 멈추거나 오류가 났을 때의 오류 위치(스택 추적)와 그때의 앱 상태, 기기·OS 정보(기기 모델·OS 버전 등), 오류 보고용 설치 식별자(Firebase 설치 ID 포함), 오류 직전의 사용 통계 이벤트 이름, 앱을 켜 둔 구간(세션)·네트워크 종류</li>
+  <li><strong>사용 통계</strong>(Google Analytics for Firebase) — 앱 설치마다 붙는 무작위 식별자(앱 인스턴스 ID), 첫 실행·세션 시작·사용 시간·앱 업데이트 같은 자동 이벤트, 앱이 보내는 이벤트 이름 5개(가입 완료·온보딩 끝·운동 끝·찐인증 제출·크루 가입 — 값 없이 이름만), 알림을 받거나 연 기록(Firebase 푸시가 남기는 범위), OS·앱 버전 같은 기기·앱 정보, 접속 IP 주소로 추정한 나라·지역(Google 은 IP 주소 자체를 남기지 않음). 도시 단위 위치·기기 모델 같은 세부 정보 수집은 꺼 두었습니다.</li>
+  <li>오류 보고와 사용 통계에는 계정 식별자·닉네임·이메일, 몸 정보·체중·식단, 무게·횟수, 위치 좌표, 사진·영상, 글 내용을 넣지 않습니다. 오류 보고와 사용 통계는 앱을 처음 열 때부터(가입 전 포함) 보내며, 설정에서 끌 수 있습니다(<a href="#auto-collect">12절</a>).</li>
+  <li><strong>운영 기록</strong> — 이용 제한(종류·기간·이유·이의로 푼 기록), 계정 해지 예고(사유·날짜·취소 여부), 요청 횟수 카운터, 기기 확인용 일회용 값</li>
+</ul>
+
+<h3>2-6. 모으지 않는 것</h3>
+<ul>
+  <li><strong>심박</strong> — 워치 화면에 운동 중 표시만 하고, 폰·서버로 보내거나 저장하지 않습니다.</li>
+  <li><strong>음식 사진</strong> — 식단은 식품 검색·직접 입력만 씁니다.</li>
+  <li>연락처, 사진 보관함(앨범), 마이크 소리, 광고 ID, 이동 경로, 결제 정보</li>
+</ul>
+
+<h3>2-7. 모으는 방법</h3>
+<p>앱 화면에서 이용자가 입력하거나, 앱을 쓰면서 자동으로 생기거나, 이용자가 고른 소셜 로그인 제공자(카카오·Apple·Google)에게서 받습니다. 소셜 로그인 자체는 각 회사의 처리방침을 따릅니다.</p>
+
+<h2 id="visible">3. 다른 이용자에게 보이는 정보</h2>
+<p>아래는 기능을 쓰면 다른 이용자에게 보입니다. 서로 차단하면 보이지 않습니다.</p>
+<ul>
+  <li><strong>닉네임</strong> — 같은 크루원, 같은 주 리그 그룹원(크루 밖 사람 포함), 내 PR 을 판정하는 심판, 내 초대 코드를 가진 사람(초대 미리보기)</li>
+  <li><strong>크루원에게</strong> — 크루 글·댓글·반응, 운동을 마치면 자동으로 올라가는 운동 글(판정·작업량·세트 수·운동 시간·신기록 종목·무게·횟수·연속 주), 찐인증 사진의 <strong>썸네일</strong>, 레벨·업적·연속 주·운동 횟수·대표 PR</li>
+  <li><strong>리그 그룹원에게</strong> — 닉네임·리그 원판·점수·순위·순위 변동</li>
+  <li><strong>PR 심판 3명에게</strong> — 영상·종목·무게·횟수·이전 최고·닉네임. 심판은 크루 밖의 처음 보는 사람일 수 있으며, 신청할 때마다 따로 확인을 받습니다.</li>
+  <li>크루를 떠나도 쓴 글은 남고 닉네임은 가려집니다. 떠난 뒤에도 내 글·댓글은 지울 수 있습니다.</li>
+  <li><strong>몸 정보·체중·식단·위치·내 헬스장은 다른 이용자에게 보이지 않습니다.</strong></li>
+</ul>
+
+<h2 id="retention">4. 보유·이용 기간</h2>
+<p>원칙은 <strong>계정을 삭제할 때 바로 지우는 것</strong>입니다. 아래 정보는 그 전에 정해진 기간이 지나면 지웁니다.</p>
+<table>
+  <thead><tr><th scope="col">정보</th><th scope="col">보유 기간</th></tr></thead>
+  <tbody>
+    <tr><td>계정·닉네임·동의 기록·운동 기록·레벨·업적·주 목표 이력·알림 설정</td><td>계정 삭제 때까지</td></tr>
+    <tr><td>몸 정보·플랜·루틴·체중·식단·조정 이력</td><td>계정 삭제 또는 건강정보 동의 철회 때 바로 삭제. 그 전에도 언제든 지울 수 있음</td></tr>
+    <tr><td>찐인증 사진 원본</td><td>찍은 지 90일</td></tr>
+    <tr><td>찐인증 썸네일·판정 결과</td><td>계정 삭제 때까지</td></tr>
+    <tr><td>제출하지 않은 찐인증 사진</td><td>7일</td></tr>
+    <tr><td>찐인증 위치 좌표 · 「내 주변」 위치 · 검색어</td><td>저장하지 않음(요청을 처리하는 동안만)</td></tr>
+    <tr><td>내 헬스장</td><td>등록 해제 또는 계정 삭제 때</td></tr>
+    <tr><td>헬스장 추가 시각</td><td>7일</td></tr>
+    <tr><td>PR 영상</td><td>심판을 신청하지 않으면 올린 뒤 30일 · 신청하면 판정이 끝난 뒤 30일 · 서버 확인에서 거부되면 하루 안</td></tr>
+    <tr><td>PR 심판 신청·판정·한마디</td><td>신청한 사람의 계정이 있는 동안. 심판이 탈퇴하면 그 판정은 누가 했는지 알 수 없게 남음</td></tr>
+    <tr><td>크루 글·댓글·반응·손 들기</td><td>쓴 지 1년. 작성자는 언제든 지울 수 있고, 크루 해산·계정 삭제 때 바로 삭제</td></tr>
+    <tr><td>크루 초대 코드</td><td>만료 뒤 30일</td></tr>
+    <tr><td>크루에서 내보낸 기록</td><td>30일</td></tr>
+    <tr><td>리그 그룹·점수·순위</td><td>그 주와 지난 52주</td></tr>
+    <tr><td>레이드 출석 기록</td><td>52주</td></tr>
+    <tr><td>콕 찌르기 기록</td><td>30일</td></tr>
+    <tr><td>동기 크루 신청</td><td>매칭·취소 때 바로. 오래 멈춘 신청은 12주</td></tr>
+    <tr><td>앱 안 알림</td><td>30일</td></tr>
+    <tr><td>푸시 토큰</td><td>로그아웃·알림 거부·토큰 무효 때, 또는 마지막 확인 뒤 270일</td></tr>
+    <tr><td>오류 보고(Firebase Crashlytics — Google 이 보관)</td><td>받은 뒤 90일이 지나면 지우기 시작</td></tr>
+    <tr><td>사용 통계(Google Analytics — Google 이 보관)</td><td>사람별·이벤트별 기록 2개월(매달 자동 삭제). 사람을 가리키지 않는 집계 수치(일별 이용자 수 등)는 이 기간과 상관없이 남을 수 있음</td></tr>
+    <tr><td>차단 목록</td><td>차단 해제 때</td></tr>
+    <tr><td>신고</td><td>처리 뒤 90일(처리되지 않은 신고는 1년). 신고자나 대상자가 탈퇴하면 그 사람의 계정 식별자와 사진·영상 경로는 바로 지우고, 신고 사본의 글·닉네임은 이 기간까지 남김(신고 처리 근거)</td></tr>
+    <tr><td>이용 제한 기록</td><td>제한이 끝난 뒤 90일</td></tr>
+    <tr><td>계정 해지 예고</td><td>예고를 취소하면 취소한 뒤 90일. 해지하면 계정과 함께 바로</td></tr>
+    <tr><td>서버 접속 기록(IP 주소 등)</td><td>최대 7일</td></tr>
+    <tr><td>로그인 기록(인증 감사 로그 — IP 주소 포함)</td><td>계정 삭제 때까지</td></tr>
+    <tr><td>실시간 갱신 신호(글 번호만)</td><td>3일</td></tr>
+    <tr><td>떠나는 이유(달별 수)</td><td>2년 — 사람과 이을 수 없는 통계</td></tr>
+    <tr><td>서버 DB 백업(암호화)</td><td>7일</td></tr>
+  </tbody>
+</table>
+<p>지금은 다른 법령에 따라 따로 보관하는 개인정보가 없습니다. 법령에 따라 보관해야 하는 정보가 생기면 항목·기간·근거를 이 방침에 적고, 정해진 기간이 지나면 지웁니다.</p>
+
+<h2 id="destruction">5. 파기 절차와 방법</h2>
+<ul>
+  <li>보유 기간이 끝나거나 처리 목적을 이루면 지체 없이 지웁니다. 기간이 지난 기록·파일은 매일 도는 정리 작업이 지우므로, 정해진 기간보다 최대 하루쯤 늦을 수 있습니다.</li>
+  <li>서버 기록은 데이터베이스에서 삭제하고, 사진·영상은 파일 저장소에서 삭제합니다. 종이로 출력해 두는 개인정보는 없습니다.</li>
+</ul>
+<h3>계정을 삭제하면</h3>
+<ul>
+  <li>서버에 있는 내 기록을 바로 지웁니다. 다른 사람의 결과에 남은 것(내가 심판으로 낸 판정, 내가 보낸 알림, 신고)은 나를 가리키는 식별자만 지우고 남깁니다.</li>
+  <li>찐인증 사진·PR 영상 파일은 그때 바로 지우고, 일부를 지우지 못하면 다음 정리에서 지웁니다(최대 약 하루).</li>
+  <li>이미 만든 <strong>암호화 백업에는 최대 7일 남았다가</strong> 자동으로 지워집니다. 백업으로 복원하는 일이 생기면 그 사이 들어온 삭제 요청을 다시 처리합니다.</li>
+  <li><strong>소셜 로그인 연결</strong> — 카카오는 카카오에 회원번호를 보내 연결을 끊습니다. 실패하면 다시 시도하고, 7일이 지나면 끊지 못해도 회원번호를 지웁니다. Apple 은 삭제 직전에 받은 일회용 코드로 연결을 해지합니다. 실패하면 iPhone 설정 › Apple 계정 › 로그인 및 보안 › Apple로 로그인에서 직접 끊을 수 있습니다. Google 은 서버에 Google 토큰이 없어 끊지 않으니, 원하면 Google 계정 설정에서 직접 끊어 주세요.</li>
+  <li>폰에 있는 이 계정의 운동 기록·로그인 정보·임시 저장도 지우고, 짝지은 워치에 남은 기록도 지웁니다.</li>
+  <li>오류 보고·사용 통계는 계정과 묶지 않아 계정 삭제로 따로 지우지 않고, <a href="#retention">4절</a>의 기간이 지나면 Google 에서 지워집니다. 서버의 푸시 토큰은 바로 지웁니다.</li>
+  <li><strong>운영자가 이용 계약을 해지한 경우</strong>(<a href="./terms.html#a18">이용약관 제18조</a>) — 서버 기록은 위와 같이 지우고, 사진·영상 파일과 카카오 연결은 다음 정리에서 지우거나 끊습니다. Apple 연결은 일회용 코드가 없어 운영자가 끊을 수 없으니 위 경로에서 직접 끊어 주세요. 폰·워치 앱에 남은 기록은 앱을 지우면 함께 지워집니다.</li>
+</ul>
+
+<h2 id="sensitive">6. 민감정보(건강) 처리</h2>
+<ul>
+  <li><strong>무엇을</strong> — <a href="#items">2-2</a>의 몸 정보·체중·식단·조정 이력</li>
+  <li><strong>왜</strong> — 맞춤 운동 플랜·루틴과 하루 칼로리·단백질 목표를 계산하고, 체중 추세로 2주마다 칼로리를 자동으로 조정하며, 체중·식단 기록을 보여 주려고</li>
+  <li><strong>동의</strong> — 가입 화면에서 다른 동의와 따로 받습니다. 지금 앱은 이 동의를 <strong>가입 필수 항목</strong>으로 받습니다.</li>
+  <li><strong>누가 보나</strong> — 본인만 봅니다. 크루·리그·심판 등 다른 이용자에게 보이지 않고, 잠금 화면·워치·알림에도 몸 숫자를 띄우지 않습니다. 몸 기록 화면은 최근 앱 목록의 미리보기에서 가립니다.</li>
+  <li><strong>철회</strong> — 마이 › 설정 › 개인정보 › 건강정보 처리 동의에서 언제든 철회할 수 있습니다. 철회하면 몸 정보·플랜·루틴(자동 증량 설정 포함)·체중·식단·조정 이력을 바로 지우고, 식단·체중 퀘스트로 받은 XP 도 빠집니다. 지운 기록은 다시 동의해도 되살아나지 않습니다.</li>
+  <li><strong>철회해도 남는 것</strong> — 주 목표 이력(주 몇 회 목표를 언제부터 적용했는지). 「n주 연속」 출근 도장을 계산하는 데 필요해 계정 삭제 때까지 남깁니다.</li>
+  <li>민감정보는 공개되지 않으므로 따로 공개·비공개를 고를 필요가 없습니다.</li>
+</ul>
+
+<h2 id="location">7. 위치 정보 처리</h2>
+<ul>
+  <li><strong>찐인증</strong>(정확한 위치 권한) — 사진을 찍는 순간 한 번(최대 10초)만 위치를 잽니다. 백그라운드 위치는 쓰지 않고 이동 경로를 저장하지 않습니다. 좌표는 폰의 업로드 대기와 판정 요청에만 실립니다. 서버는 받는 즉시 내 헬스장과의 거리를 재서 「헬스장 안/밖·맞은 헬스장·100m 단위 거리 구간」으로 바꾸고 좌표와 정확한 거리를 버립니다. 데이터베이스와 로그에는 좌표가 남지 않습니다. 폰에 있던 사본은 판정을 받으면 바로 지웁니다.</li>
+  <li><strong>「내 주변」 헬스장 찾기</strong>(대략적인 위치 권한) — 처음 누를 때만 권한을 묻고, 약 100m 단위로 줄인 위치를 보내 거리 계산에만 쓰며 저장하지 않습니다.</li>
+  <li><strong>거부하면</strong> — 헬스장은 검색어로 찾을 수 있습니다. 정확한 위치를 허용하지 않으면 찐인증을 받을 수 없고, 그 운동은 「일지」로 남습니다.</li>
+  <li>Android 에서는 Google Play 서비스로 위치를 잽니다. 기기의 「Google 위치 정확도」 설정이 켜져 있으면 Google 이 위치 계산을 처리할 수 있으며, 이는 Google 의 처리방침을 따릅니다.</li>
+</ul>
+
+<h2 id="third-party">8. 제3자 제공</h2>
+<p>운영자는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 법률에 특별한 규정이 있거나 수사기관 등이 법령이 정한 절차에 따라 요구하는 경우는 예외입니다. 다른 이용자에게 보이는 정보는 <a href="#visible">3절</a>과 같고, 크루 초대 공유처럼 이용자가 직접 고른 앱으로 보내는 내용은 이용자가 보내는 것입니다.</p>
+
+<h2 id="outsourcing">9. 처리 위탁</h2>
+<p>서비스 운영을 위해 아래 업체에 개인정보 처리를 맡깁니다. Supabase·Cloudflare·Google(Firebase)에는 각 업체가 정한 데이터 처리 약관에 따라 맡깁니다. 업체나 맡기는 일이 바뀌면 이 방침으로 알립니다.</p>
+<table>
+  <thead><tr><th scope="col">받는 업체</th><th scope="col">맡기는 일</th></tr></thead>
+  <tbody>
+    <tr><td>Supabase Pte. Ltd.</td><td>서버 운영(데이터베이스·로그인 인증·서버 함수·실시간 신호)과 서버 접속 기록 보관. 데이터베이스 저장 위치는 대한민국(서울)</td></tr>
+    <tr><td>Cloudflare, Inc.</td><td>찐인증 사진·PR 영상 파일 보관·전달(Cloudflare R2)</td></tr>
+    <tr><td>Google LLC</td><td>푸시 알림 전달(Firebase Cloud Messaging — 두 앱), 앱 오류 보고 수집·분석(Firebase Crashlytics — 두 앱), 앱 사용 통계(Google Analytics for Firebase — 두 앱), Android 기기 무결성 확인(Play Integrity), Android 위치 측정(Google Play 서비스 — 기기 설정에 따라), Wear OS 워치와 폰의 동기화 중계(Wear OS Data Layer — 블루투스로 연결되지 않았을 때, 종단 간 암호화)</td></tr>
+    <tr><td>Apple Inc.</td><td>iPhone 푸시 알림 전달(APNs — Firebase 가 넘김), iPhone 기기 무결성 확인(App Attest)</td></tr>
+    <tr><td>GitHub, Inc.</td><td>운영 데이터베이스의 암호화된 백업 보관(GitHub Actions)</td></tr>
+  </tbody>
+</table>
+
+<h2 id="transfer">10. 국외 이전</h2>
+<p>아래 업체에 처리를 맡기거나 보관하면서 개인정보가 국외로 이전됩니다. 이전 근거는 「개인정보 보호법」 제28조의8 제1항 제3호(계약 이행을 위한 처리 위탁·보관)입니다. 모든 이전은 서비스를 쓰는 동안 암호화된 통신(HTTPS)으로 이뤄집니다.</p>
+
+<h3>Cloudflare, Inc.</h3>
+<table>
+  <tbody>
+    <tr><th scope="row">연락처</th><td>dpo@cloudflare.com (101 Townsend St., San Francisco, CA 94107, USA)</td></tr>
+    <tr><th scope="row">국가</th><td>미국 회사. 아시아·태평양 지역에 저장하도록 요청했지만 보장되지 않으며, Cloudflare 가 저장 국가를 따로 알려 주지 않아 미국 등 Cloudflare 시설이 있는 다른 나라에 저장될 수 있습니다.</td></tr>
+    <tr><th scope="row">이전 항목</th><td>찐인증 사진 원본·썸네일, PR 영상(메타데이터를 지운 사진·소리 없는 영상 — 파일 이름에 계정 정보 없음)</td></tr>
+    <tr><th scope="row">시기·방법</th><td>사진·영상을 올리고 볼 때, 서버가 발급한 짧은 기한의 주소로 전송</td></tr>
+    <tr><th scope="row">목적</th><td>파일 보관·전달</td></tr>
+    <tr><th scope="row">보유 기간</th><td><a href="#retention">4절</a>의 기간(사진 원본 90일 등). 이와 별도로 저장소 자동 삭제 규칙(사진 100일·영상 45일)이 안전망으로 걸려 있음</td></tr>
+    <tr><th scope="row">거부 방법·효과</th><td>찐인증·PR 심판을 쓰지 않으면 이전되지 않습니다. 이 경우 운동은 「일지」로 남아 리그·레이드 같은 경쟁에 반영되지 않고, PR 심판을 받을 수 없습니다.</td></tr>
+  </tbody>
+</table>
+
+<h3>Google LLC</h3>
+<table>
+  <tbody>
+    <tr><th scope="row">연락처</th><td>googlekrsupport@google.com · +82-2-531-9000 (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA)</td></tr>
+    <tr><th scope="row">국가</th><td>미국. Firebase(푸시·오류 보고)는 Google 이나 Google 대리인의 시설이 있는 어느 나라에서든 처리·보관할 수 있습니다. 사용 통계(Google Analytics)도 미국 등 Google 데이터센터가 있는 여러 나라에서 처리·보관될 수 있습니다(목록: <a href="https://datacenters.google/locations/">datacenters.google/locations</a>).</td></tr>
+    <tr><th scope="row">이전 항목</th><td>푸시: 푸시 토큰(Firebase 설치 ID — iPhone 은 이와 묶인 Apple 푸시 토큰도)·기기·앱 정보(OS 버전·기기 모델·앱 버전 등)·알림 제목과 본문(보낸 사람 닉네임·리그 원판 이름·순위 숫자)·알림 종류 / 오류 보고·사용 통계: <a href="#items">2-5</a>의 오류 보고·사용 통계 항목(계정 식별자·닉네임·건강정보·운동 내용은 넣지 않음) / Android 찐인증 때 기기 무결성 토큰(기기 판정·앱 패키지·서명 인증서 요약값·요청 해시·시각)</td></tr>
+    <tr><th scope="row">시기·방법</th><td>알림이 생길 때, 앱을 쓰는 동안(오류가 나면 그때나 다음 실행 때 오류 보고, 사용 통계는 모아서 수시로), 찐인증을 제출할 때 암호화된 통신(HTTPS)으로 전송</td></tr>
+    <tr><th scope="row">목적</th><td>푸시 알림 전달, 앱 오류 원인 찾기, 앱 사용 흐름 통계, 기기·앱 위변조 확인</td></tr>
+    <tr><th scope="row">보유 기간</th><td>푸시 토큰(Firebase 설치 ID): Google 은 설치 ID 를 지우라는 요청이 있거나 앱을 270일 쓰지 않아 스스로 지울 때까지 보관하고, 지운 뒤 180일 안에 시스템과 백업에서도 지웁니다(운영자 서버의 사본은 <a href="#retention">4절</a>대로 지움) / 배달하지 못한 알림: 최대 4주 보관 뒤 버림 / 오류 보고: 90일이 지나면 지우기 시작 / 사용 통계: 사람별·이벤트별 기록 2개월(사람을 가리키지 않는 집계 수치는 남을 수 있음) / 무결성 토큰: Google 이 정한 기간이 지나면 지웁니다(구체적인 기간은 공개되지 않음). 운영자 서버는 무결성 토큰을 저장하지 않고 결과(통과·실패·확인 불가)만 남깁니다.</td></tr>
+    <tr><th scope="row">거부 방법·효과</th><td>앱 설정에서 알림 종류별로, 또는 기기 설정에서 알림을 끌 수 있습니다(앱 안 알림 목록은 그대로). 알림을 허용하지 않은 기기는 푸시 토큰을 등록하지 않고, 이미 등록됐다면 서버에서 지웁니다. 오류 보고·사용 통계는 마이 › 설정 › 개인정보의 「사용 통계·오류 보고 보내기」를 끄면 보내지 않으며, 앱 이용에는 영향이 없습니다(<a href="#auto-collect">12절</a>). 찐인증을 쓰지 않으면 무결성 확인을 하지 않습니다.</td></tr>
+  </tbody>
+</table>
+
+<h3>Apple Inc.</h3>
+<table>
+  <tbody>
+    <tr><th scope="row">연락처</th><td>apple.com/kr/privacy/contact · +82-2-6712-6700 (Apple 개인정보 보호 팀)</td></tr>
+    <tr><th scope="row">국가</th><td>미국</td></tr>
+    <tr><th scope="row">이전 항목</th><td>iPhone 푸시 토큰·알림 제목과 본문 / iPhone 찐인증 때 기기 확인(App Attest) 정보</td></tr>
+    <tr><th scope="row">시기·방법</th><td>알림이 생길 때, 찐인증을 준비·제출할 때 네트워크로 전송</td></tr>
+    <tr><th scope="row">목적</th><td>푸시 알림 전달, 기기·앱 위변조 확인</td></tr>
+    <tr><th scope="row">보유 기간</th><td>전달하지 못한 푸시 알림: 최대 30일 / 기기 확인(App Attest) 정보: Apple 이 기간을 따로 공개하지 않으며 Apple 의 개인정보 처리방침에 따릅니다.</td></tr>
+    <tr><th scope="row">거부 방법·효과</th><td>앱 설정에서 알림 종류별로, 또는 기기 설정에서 알림을 끌 수 있습니다(앱 안 알림 목록은 그대로). 알림을 허용하지 않은 기기는 푸시에 등록하지 않습니다. 찐인증을 쓰지 않으면 기기 확인을 하지 않습니다.</td></tr>
+  </tbody>
+</table>
+
+<h3>GitHub, Inc.</h3>
+<table>
+  <tbody>
+    <tr><th scope="row">연락처</th><td>dpo@github.com (88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA)</td></tr>
+    <tr><th scope="row">국가</th><td>미국</td></tr>
+    <tr><th scope="row">이전 항목</th><td>운영 데이터베이스 전체(계정·건강정보를 포함한 서버 기록)의 <strong>암호화된 사본</strong>. 푸는 열쇠는 GitHub 에 두지 않습니다.</td></tr>
+    <tr><th scope="row">시기·방법</th><td>매일 오전 3시(한국 시각) 자동 백업 작업이 암호화해 올림</td></tr>
+    <tr><th scope="row">목적</th><td>장애·사고 때 복구</td></tr>
+    <tr><th scope="row">보유 기간</th><td>7일</td></tr>
+    <tr><th scope="row">거부 방법·효과</th><td>서버 운영에 필요해 따로 거부할 수 없습니다. 원하지 않으면 계정을 삭제할 수 있으며, 삭제 뒤에도 최대 7일 백업에 남습니다.</td></tr>
+  </tbody>
+</table>
+<h3>Supabase Pte. Ltd.</h3>
+<table>
+  <tbody>
+    <tr><th scope="row">연락처</th><td>privacy@supabase.com (65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513)</td></tr>
+    <tr><th scope="row">국가</th><td>데이터베이스와 자체 백업은 대한민국(서울)에 저장합니다. 시스템 로그·장애 지원 기록은 싱가포르·미국 등 Supabase 와 그 하위 처리업체가 있는 나라에서 처리될 수 있고, 서버 함수는 이용자와 가까운 다른 지역에서 실행될 수 있습니다.</td></tr>
+    <tr><th scope="row">이전 항목</th><td>서버 접속 기록(IP 주소·User-Agent·요청 시각·요청 주소), 장애 지원에 필요한 기록, 서버 함수가 처리하는 동안의 요청 내용</td></tr>
+    <tr><th scope="row">시기·방법</th><td>앱이 서버와 통신할 때, 장애 지원을 요청할 때 암호화된 통신(HTTPS)으로 전송</td></tr>
+    <tr><th scope="row">목적</th><td>서버 운영·장애 대응</td></tr>
+    <tr><th scope="row">보유 기간</th><td><a href="#retention">4절</a>의 서버 접속 기록 기간. 서버 함수가 처리한 요청 내용은 처리 뒤 함수에 남기지 않음</td></tr>
+    <tr><th scope="row">거부 방법·효과</th><td>서버 운영에 필요해 따로 거부할 수 없습니다. 원하지 않으면 계정을 삭제할 수 있습니다.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="device">11. 기기에 저장되는 정보</h2>
+<ul>
+  <li><strong>운동 기록</strong> — 폰에 먼저 저장한 뒤 서버로 올립니다. iCloud 백업(iPhone)과 Google 백업(Android — 화면 잠금으로 종단 간 암호화되는 기기만)에 들어갑니다. 로그아웃해도 지우지 않고 숨겨 두었다가 같은 계정으로 다시 로그인하면 이어서 올립니다. 그래서 공용 기기의 백업에는 그 기기에서 로그인했던 다른 계정의 숨긴 기록도 들어갈 수 있습니다(앱 화면에는 보이지 않음). 계정을 삭제하면 그 계정의 기록을, 앱을 지우면 모든 기록을 지웁니다.</li>
+  <li><strong>찐인증 업로드 대기(사진·좌표)·플랜 사본·연속 주 사본</strong> — 백업에서 빼고, 로그아웃하면 지웁니다.</li>
+  <li><strong>로그인 정보</strong> — iPhone 키체인·Android 키스토어로 암호화해 두고, 백업·기기 이전에서 뺍니다.</li>
+  <li><strong>워치</strong> — 운동 중 세트 기록과 지금 운동 상태를 짝지은 폰과 주고받습니다(Apple WatchConnectivity·Wear OS Data Layer). 워치에는 계정·몸 정보를 보내지 않습니다. 심박은 워치 화면에만 보입니다.</li>
+  <li><strong>잠금 화면</strong> — 운동 중에는 루틴·종목·세트·무게가 잠금 화면(실시간 현황·진행 알림)에 보일 수 있습니다. 기기 설정에서 잠금 화면의 민감한 내용을 가릴 수 있습니다. 휴식 끝 알림은 고정 문구만 씁니다.</li>
+  <li><strong>Firebase 식별자와 보내기 전 보고</strong> — Firebase 가 기기에 Firebase 설치 ID·사용 통계 식별자와, 아직 보내지 못한 오류 보고·사용 통계를 잠시 둡니다. 앱을 다시 설치하거나 앱 데이터를 지우면 새 식별자가 만들어집니다. Android 는 이것들을 백업·기기 이전에서 뺍니다.</li>
+  <li><strong>설정 값과 푸시 등록 기록</strong> — 「사용 통계·오류 보고 보내기」 켬·끔은 계정이 아니라 이 기기에 저장합니다(다른 기기에서는 따로 정함). 마지막으로 서버에 보낸 푸시 토큰·계정·시각도 같은 값을 자주 다시 보내지 않으려고 기기에 두며, 로그아웃·계정 삭제 때 지웁니다.</li>
+</ul>
+
+<h2 id="auto-collect">12. 자동 수집 장치(쿠키 등)</h2>
+<ul>
+  <li>앱은 쿠키를 쓰지 않습니다. 이 웹페이지도 쿠키·스크립트·분석 도구를 쓰지 않습니다.</li>
+  <li>앱 안에는 Google 의 오류 보고 도구(Firebase Crashlytics)와 사용 통계 도구(Google Analytics for Firebase)가 들어 있습니다. 쿠키 대신 앱 설치마다 만드는 무작위 식별자로 같은 설치에서 온 기록을 묶습니다. 모으는 항목은 <a href="#items">2-5</a>, 보유 기간은 <a href="#retention">4절</a>, 국외 이전은 <a href="#transfer">10절</a>에 있습니다.</li>
+  <li>쓰는 곳은 앱 오류를 찾아 고치는 일과, 어느 단계에서 앱을 떠나는지 수로 보는 일뿐입니다. 광고에 쓰지 않고, 다른 회사의 데이터와 합치지 않습니다. 사용 통계에 계정 ID 를 넣지 않고, Google 신호(Google signals)와 Google 과의 데이터 공유 설정은 모두 꺼 두었습니다.</li>
+  <li><strong>거부 방법</strong> — 마이 › 설정 › 개인정보 맨 아래 「사용 통계·오류 보고 보내기」를 끄면 두 도구가 모으지도 보내지도 않습니다. 보내지 못한 오류 보고는 지우고, 사용 통계 식별자는 새로 만들어 앞의 기록과 이어지지 않게 합니다. 처음에는 켜져 있고(앱을 처음 열 때부터), 이 설정은 기기마다 따로 저장됩니다. 꺼도 앱의 다른 기능은 그대로 쓸 수 있습니다. 끄기 전에 이미 보낸 기록은 <a href="#retention">4절</a>의 기간 동안 Google 에 남습니다.</li>
+  <li>광고 ID(IDFA·Android 광고 ID)를 모으지 않고, 앱 추적 허용을 요청하지 않으며, 다른 회사의 앱·웹사이트에서 이용자를 추적하지 않습니다.</li>
+  <li>푸시 알림용 Firebase 설치 ID 는 알림을 허용한 기기만 서버에 등록합니다. 기기 설정에서 알림을 허용하지 않으면 등록하지 않습니다.</li>
+  <li>자동으로 생기는 접속 기록은 <a href="#items">2-5</a>와 같습니다.</li>
+  <li>카카오 로그인을 쓰면 카카오 SDK 가 요청에 기기 모델(iPhone 은 기기 종류), OS 버전, 언어와 국가, 화면 크기(iPhone), 앱 식별자(번들 ID·패키지 이름)와 앱 버전, 앱 서명 확인값(Android), SDK 버전을 함께 보냅니다. 광고 식별자는 보내지 않습니다. 카카오가 받은 정보는 카카오의 개인정보 처리방침을 따릅니다.</li>
+</ul>
+
+<h2 id="automated">13. 자동으로 내려지는 결정</h2>
+<p>아래는 사람이 보지 않고 규칙으로 정해집니다.</p>
+<ul>
+  <li><strong>찐인증 판정</strong> — 사진 재사용·위치·기기 확인 결과로 「인증·보류·일지」를 정합니다. 보류는 운영자가 확인합니다.</li>
+  <li><strong>운동 기록 시각 검사</strong> — 기기 시각이 서버가 받은 시각과 크게 어긋나는 기록은 XP·출근 도장에서 뺍니다.</li>
+  <li><strong>신고 자동 가림</strong> — 서로 다른 크루원 3명이 신고한 글은 작성자에게만 보이게 가립니다. 운영자가 다시 보고 풀 수 있습니다.</li>
+  <li><strong>심판 쉼</strong> — 최근 10번의 판정 중 4번 이상이 최종 결과와 다르면 14일 동안 심판 배정에서 뺍니다.</li>
+</ul>
+<p>이 결정에 대해 설명을 요구하거나 사람이 다시 봐 달라고 <a href="mailto:Eom-kicheol@naver.com">Eom-kicheol@naver.com</a>으로 요청할 수 있습니다.</p>
+
+<h2 id="rights">14. 이용자의 권리와 행사 방법</h2>
+<p>이용자는 언제든 개인정보 열람, 정정·삭제, 처리 정지, 동의 철회를 요구할 수 있습니다(「개인정보 보호법」 제35조~제37조). 대부분은 앱에서 바로 할 수 있습니다. 설정은 마이 탭 오른쪽 위 버튼으로 들어갑니다.</p>
+<table>
+  <thead><tr><th scope="col">하고 싶은 것</th><th scope="col">방법</th></tr></thead>
+  <tbody>
+    <tr><td>내 정보 보기(열람)</td><td>마이 › 설정 › 개인정보 › <strong>내 데이터 내려받기</strong> — 내 기록을 파일(JSON) 하나로 받습니다. 하루 3번까지. 다른 사람의 정보·운영 메모·보안 값은 빠지고(이용 제한·해지 예고는 종류·기간·날짜만), 사진·영상은 목록(크기·시각)만 담깁니다. 너무 커서 못 받으면 메일로 요청해 주세요.</td></tr>
+    <tr><td>건강정보 처리 중단(동의 철회)</td><td>마이 › 설정 › 개인정보 › <strong>건강정보 처리 동의</strong></td></tr>
+    <tr><td>기록 지우기</td><td>체중·식단 기록, 크루 글·댓글은 그 화면에서 지웁니다.</td></tr>
+    <tr><td>알림 끄기</td><td>마이 › 설정 › 알림(종류별·방해 금지 시간), 또는 기기 설정</td></tr>
+    <tr><td>오류 보고·사용 통계 보내지 않기</td><td>마이 › 설정 › 개인정보 › <strong>사용 통계·오류 보고 보내기</strong> 끄기(기기마다 따로)</td></tr>
+    <tr><td>위치·카메라 권한 끄기</td><td>기기 설정 › 모두의 쇠질</td></tr>
+    <tr><td>광고성 정보 수신 철회</td><td><a href="mailto:Eom-kicheol@naver.com">Eom-kicheol@naver.com</a>으로 요청해 주세요.</td></tr>
+    <tr><td>계정 삭제</td><td>마이 › 설정 › <strong>계정 삭제</strong>(삭제 전에 내 데이터를 먼저 내려받을 수 있음). 앱을 쓸 수 없으면 <a href="./support.html">지원 페이지</a>의 안내를 따르거나 메일로 요청해 주세요.</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>앱에서 할 수 없는 요청(정정 등)은 <a href="mailto:Eom-kicheol@naver.com">Eom-kicheol@naver.com</a>으로 보내 주세요. 요청한 사람이 본인인지 확인한 뒤 10일 안에 처리 결과를 알립니다. 닉네임·가입한 로그인 방법·쓰던 기기를 서버 기록과 맞춰 보며, 신분증 사본은 받지 않습니다.</li>
+  <li>대리인을 통해서도 요청할 수 있으며, 이때는 위임을 확인할 수 있는 자료를 요청할 수 있습니다.</li>
+  <li>법률에 따라 다른 사람의 권리를 침해할 우려가 있는 경우 등에는 요청이 제한될 수 있으며, 그 이유를 알려 드립니다.</li>
+</ul>
+
+<h2 id="minors">15. 만 19세 미만</h2>
+<p>쇠질은 만 19세 이상만 가입할 수 있습니다. 가입할 때 만 19세 이상인지 확인받고, 몸 정보의 나이도 19세 이상만 받습니다. 만 19세 미만의 개인정보는 알고 모으지 않습니다. 만 19세 미만이 가입한 사실이 확인되면 <a href="./terms.html#a18">이용약관 제18조</a>에 따라 계정을 해지하고 개인정보를 지웁니다.</p>
+
+<h2 id="security">16. 안전성 확보 조치</h2>
+<h3>관리적 조치</h3>
+<ul>
+  <li>서버 관리 화면에 들어갈 수 있는 사람을 최소로 두고 2단계 인증을 켭니다.</li>
+  <li>기능을 만들 때와 출시 전에 보안 점검을 하고 그 결과를 기록합니다.</li>
+</ul>
+<h3>기술적 조치</h3>
+<ul>
+  <li>앱과 서버 사이의 모든 통신을 HTTPS 로 암호화합니다(Android 는 암호화하지 않은 통신을 막음).</li>
+  <li>데이터베이스의 모든 표에 행 단위 접근 제어를 걸어 본인 기록만 읽게 하고, 쓰기는 값을 검사하는 서버 함수로만 합니다.</li>
+  <li>앱에는 공개용 키만 넣고, 관리자 키는 서버에만 둡니다.</li>
+  <li>로그인 정보는 기기의 안전한 저장소(키체인·키스토어)에 암호화해 둡니다.</li>
+  <li>서버 백업은 암호화하고, 푸는 열쇠는 백업을 보관하는 곳과 따로 둡니다.</li>
+  <li>로그에 글 본문·토큰·좌표·몸 정보 같은 개인정보를 남기지 않고, 이용자 입력을 요청 주소에 싣지 않습니다.</li>
+  <li>찐인증 사진의 GPS·촬영 기기 등 메타데이터를 지우고, PR 영상은 소리 없이 찍으며 위치·기기 정보가 있으면 서버가 받지 않습니다.</li>
+  <li>요청 횟수를 제한하고, 찐인증 때 기기·앱이 위변조되지 않았는지 확인합니다.</li>
+</ul>
+<h3>물리적 조치</h3>
+<ul>
+  <li>서버와 파일은 Supabase·Cloudflare 의 데이터센터에 있으며, 시설 출입 통제 등 물리적 보안은 각 업체가 맡습니다.</li>
+</ul>
+
+<h2 id="officer">17. 개인정보 보호책임자</h2>
+<p>개인정보 처리에 관한 문의·불만·피해 구제는 아래로 연락해 주세요. 지체 없이 답하고 처리합니다.</p>
+<table>
+  <tbody>
+    <tr><th scope="row">개인정보 보호책임자</th><td>「모두의 쇠질」 운영자</td></tr>
+    <tr><th scope="row">메일</th><td><a href="mailto:Eom-kicheol@naver.com">Eom-kicheol@naver.com</a></td></tr>
+  </tbody>
+</table>
+
+<h2 id="remedy">18. 권익침해 구제 방법</h2>
+<p>개인정보 침해로 도움이 필요하면 아래 기관에 분쟁 조정이나 상담을 신청할 수 있습니다.</p>
+<ul>
+  <li>개인정보분쟁조정위원회: (국번 없이) 1833-6972 · <a href="https://www.kopico.go.kr">www.kopico.go.kr</a></li>
+  <li>개인정보침해신고센터(한국인터넷진흥원): (국번 없이) 118 · <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a></li>
+  <li>대검찰청: (국번 없이) 1301 · <a href="https://www.spo.go.kr">www.spo.go.kr</a></li>
+  <li>경찰청: (국번 없이) 182 · <a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a></li>
+</ul>
+
+<h2 id="changes">19. 처리방침 변경</h2>
+<ul>
+  <li>이 처리방침은 2026년 12월 16일부터 시행합니다. 첫 판이라 이전 처리방침은 없습니다.</li>
+  <li>모으는 항목·위탁·국외 이전이 바뀌는 등 내용을 고치면 시행 7일 전부터(이용자에게 불리한 변경은 30일 전부터) 앱 업데이트 안내와 이 페이지로 알립니다. 무엇이 바뀌었는지 앞뒤를 나란히 보여 주고, 이전 처리방침도 이 페이지에서 볼 수 있게 둡니다.</li>
+</ul>
+
+<footer>
+  <p>가입 때 받는 동의의 자세한 내용은 <a href="./consent.html">가입 동의 안내</a>, 서비스 이용 조건은 <a href="./terms.html">이용약관</a>에 있습니다.</p>
+  <p>문의 <a href="mailto:Eom-kicheol@naver.com">Eom-kicheol@naver.com</a></p>
+</footer>
+
+</body>
+</html>
