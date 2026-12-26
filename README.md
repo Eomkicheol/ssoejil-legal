@@ -1,6 +1,6 @@
 # ssoejil-legal
 
-「모두의 쇠질」 앱의 **소개·이용약관·개인정보 처리방침·가입 동의 안내·지원 페이지**를 GitHub Pages 로 호스팅하는 저장소입니다.
+「모두의 쇠질」 앱의 **소개·이용약관·개인정보 처리방침·가입 동의 안내·위치기반서비스 이용약관·지원 페이지**를 GitHub Pages 로 호스팅하는 저장소입니다.
 
 주소: https://eomkicheol.github.io/ssoejil-legal/
 
@@ -13,6 +13,7 @@ App Store·Google Play 가 처리방침·지원 페이지의 **공개 URL** 을 
 | 이용약관 | `terms.html` | 가입 화면 「이용약관」 보기 |
 | 개인정보 처리방침 | `privacy.html` | 스토어 처리방침 URL · 앱 설정 |
 | 가입 동의 안내 | `consent.html#privacy` · `#health` · `#marketing` | 가입 화면 각 동의 줄의 「보기」 |
+| 위치기반서비스 이용약관 | `location.html` | 위치 동의 시트 · 앱 설정 「위치정보 이용」 |
 
 ## 고치는 법
 
